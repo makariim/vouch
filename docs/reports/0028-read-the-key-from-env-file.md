@@ -6,6 +6,15 @@ brief: 0028-read-the-key-from-env-file
 
 # 0028 — Read the key from `.env`
 
+## For you
+
+Added 2026-12-01 in the paperwork tidy, drawn only from this report's own text.
+
+- **What the brief was for:** Make the code read the Groq key from `.env`, so it works without exporting it first.
+- **What was done:** `.env` is read at package import, by 40 lines of standard library. A shell value still wins.
+- **The result:** The traceback no longer happens. 181 tests pass, the 173 plus 8. A live audit end to end is NOT ESTABLISHED.
+- **What you must do:** Run one live audit before the demo if you want the whole chain witnessed.
+
 **`.env` is read at package import. The traceback in the brief no longer
 happens with the key unexported. A shell value still wins, tested in a real
 interpreter. 181 tests pass — the 173 that existed, plus 8.**

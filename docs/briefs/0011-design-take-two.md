@@ -1,5 +1,6 @@
 ---
 status: open
+size: checkpoint
 date: 2026-09-15
 ---
 

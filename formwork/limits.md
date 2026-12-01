@@ -46,10 +46,15 @@ Closed during the audit: writing through a pipe, `chmod` in every spelling,
 deleting or moving the folder that holds the guards, re-recording the integrity
 fingerprints, hiding a path inside a here-document.
 
+Closed since: a symbolic link to a protected file, or to the folder holding one,
+and a hard link that shares a protected file's bytes. The guard follows the
+link and asks about where it lands. **The cost:** deleting a link to a guard is
+refused too, though it would leave the guard in place. A hard link is found by
+comparing it with every file the guard protects, so a file the guard does not
+list is never compared.
+
 **Still open:** everything in the list above, for the same reason. Plus:
 
-- **Symbolic and hard links.** A link to a protected file is a different path,
-  and the guard compares paths.
 - **A long-running program.** Approved once, then doing whatever it likes.
 
 ---
@@ -73,6 +78,40 @@ contents was tried and broke the checks that read names legitimately.
 **What this means in practice:** the pair of fixtures proves a check can tell
 two inputs apart. It does not prove the check looked at what is in them.
 
+**`work-paired`** refuses a brief marked done whose report lacks the two
+read-back lines, `accepted:` with a date and `in my words:` with at least five
+words. Five is `read_back_words` under `[strength]`: 1 lets one word such as
+"accepted" through, and 0 lets the line be empty, so all that is left of the
+step is the date and the line itself. **It cannot tell whether the human wrote them, or whether they are
+true.** An agent can type both, and a sentence lifted from the report passes.
+It stops the cheapest way of skipping the step, as `predictions-first` does,
+and nothing more. Whether the line keeps anybody in the loop, or becomes a line
+people type without reading, is NOT ESTABLISHED.
+
+It also counts open briefs against `open_briefs`. It cannot see briefs that
+were never saved, or work going on in a window with no brief at all. With
+`open_briefs_per = "stream"` it counts each stream on its own, by the brief's
+`stream:` or `**Stream:**` line. It cannot tell whether a brief is in the right
+stream, and a misspelt stream is a new one.
+
+**`predictions-first`** also reads folders under `docs/` that hold a
+predictions or challenge file, because projects hold rounds beside their
+research and design. **It cannot see a round there with neither file**, and
+predictions written inside the challenge file cannot be dated apart from it.
+
+**`standing-current`** also compares the standing brief with the dates on
+briefs and reports, and refuses a "What is next" that names a brief already
+done or dropped. **Briefs and reports with no date are counted, not
+compared**, and a finished brief named only as history in "What is next" is
+refused too.
+
+**`report-shape`** refuses a report with no `## For you`, one where another
+heading comes first, one over 1,000 words, and one holding a fenced code
+block. **It cannot tell a story from a findings list rewritten as
+sentences**, and it does not require `## For the director`, because reports
+written before the rule carry a dated bridge above their old headings. Whether
+a part the human can finish keeps them in the loop is NOT ESTABLISHED.
+
 **`rule-labels`** checks that a rule naming a check names one that exists. It
 matches on the name only.
 
@@ -85,6 +124,54 @@ that reason.
 
 **`generated-current`** compares generated files with what the source produces.
 It now also reports generated files with no source at all.
+
+**`kit-leak-scan`** reads kit files for home paths, private addresses, local
+hostnames, emails and key shaped strings. **It cannot see a machine named in
+plain words**, and catching that would take a list of real names, which would
+itself be the leak. A personal folder written as `~/<word>/` looks like any
+other folder and passes. It skips wiring files, which are partly the project's
+own, and a public address or email that is still personal.
+
+**`hidden-unicode`** refuses zero width, bidirectional control and tag
+characters in kit files. **It cannot tell a harmful one from an ordinary one**:
+a right-to-left mark is normal in Arabic text, and the kit refuses it anyway.
+It does not catch look-alike letters, such as a Cyrillic letter in place of a
+Latin one, and it refuses the joiners inside a family emoji.
+
+**`roles-named`** fails a round file in `docs/rounds/` or a team row in an
+open brief that names no real role. **It cannot tell whether the right role
+was picked.** It does not read rounds held elsewhere under `docs/`, where
+notes and participant files mix, nor closed briefs, nor a team written as
+prose.
+
+**`skill-provenance`** fails a skill folder in `formwork/skills/` or
+`.claude/skills/` with no `UPSTREAM.md`, no licence file, no full commit, or a
+sha256 that no longer matches. **It cannot tell whether the licence allows the
+use made of the skill**, that is `legal`, nor whether the repository and commit
+it names are real, since it fetches nothing. A folder that says `written here,
+no upstream` is believed. It does not look for skills kept anywhere else.
+
+**`task-size`** fails an open brief with no `size:` line, which counts as a
+task, once its body runs past 12 lines (a line counted once per 80
+characters) or its report names more than 5 files changed. **It cannot tell a
+small ask that was born large**: a brief that states a size from the start
+passes, and so does a wrong size. It reads files, never time or turns, so a
+long run in a short brief with a short report is not caught. Files are counted
+from the report's "changed" sections as paths in backticks and bare file
+names, so a report that names them otherwise is undercounted. Closed briefs
+are not read.
+
+**`gates`** refuses an open brief whose `starts:` line is not met, or is not
+one of `now`, `after <stream>`, `decision NNNN`. **It cannot tell whether the
+gate was the right one, or whether the person read the report** behind the
+read-back it counts. A misspelt stream in `starts: after` is a stream nobody
+names, and is refused as such. Closed briefs are not read, so a brief that
+ran before its gate opened is not caught afterwards.
+
+**No check judges taste.** The taste packs in `formwork/taste/` are read by
+people and roles looking at pictures in a review round. Their search
+patterns are hints. A screen that passes every pack item can still look
+generic or dead, and only a person looking at it will say so.
 
 ---
 
@@ -128,6 +215,13 @@ Codex, Cursor and Gemini CLI all document a way to block, and their adapters say
 `untested` at the top. **Their hook payload shapes are assumed**, not verified.
 The guards now refuse rather than allow when they cannot read a payload, so a
 wrong assumption shows up as a refusal rather than as silent permission.
+
+**A role's `model`, `skills` and `color` bind on Claude Code only.** The
+generator passes them through as written and checks only that they are not
+empty, so a model name Claude Code does not recognise is not caught here. On
+the other three the generated file says the role asked for them and sets
+nothing. Whether those runtimes have an equivalent is NOT ESTABLISHED. An
+effort level is not carried anywhere.
 
 ---
 

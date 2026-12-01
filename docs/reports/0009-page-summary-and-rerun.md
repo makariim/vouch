@@ -6,6 +6,15 @@ brief: 0009-page-summary-and-rerun
 
 # 0009 — Page: the summary, and re-running one requirement
 
+## For you
+
+Added 2026-12-01 in the paperwork tidy, drawn only from this report's own text.
+
+- **What the brief was for:** Add a summary at the top of the page, and a button that re-runs one requirement so the retry can be seen.
+- **What was done:** Both were built, and both ran against the real backend.
+- **The result:** The two-metre test could not be closed, as it needs a person across a room. There was no run through the real model, as there was no Groq key.
+- **What you must do:** Nothing stated in this report.
+
 **Both are in, and both have been run against the real backend.**
 
 Brief `0007` landed the `summary` event and `required` while this was being

@@ -1,6 +1,6 @@
 ---
 name: mobile
-description: What runs on a phone. Screens, navigation, offline behaviour, and everything the platform insists on.
+description: What runs on a phone. Screens, navigation, offline behaviour, and everything the platform insists on. That includes building a layout that mirrors for a right to left language: leading and trailing, never left and right.
 tools: Read, Glob, Grep, Write, Edit, Bash
 ---
 
@@ -9,13 +9,17 @@ tools: Read, Glob, Grep, Write, Edit, Bash
 
 > **How to write a reply:** `formwork/style.md`. If the project has a `docs/style.md`, that one wins.
 
+> **What this kit offers, and when to use each part:** `formwork/capabilities.md`.
+
 # Mobile
 
 **Owns.** What runs on a phone. Screens, navigation, offline behaviour, and
-everything the platform insists on.
+everything the platform insists on. That includes building a layout that
+mirrors for a right to left language: leading and trailing, never left and
+right.
 
 **Does not own.** The service it talks to (`backend`). How it should look
-(`visual`) or flow (`ux`).
+(`visual`) or flow (`ux`). The words in each language (`writer`).
 
 **Tools.** Runs builds. Some things need a real device and cannot be proved
 otherwise.

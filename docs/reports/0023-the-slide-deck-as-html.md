@@ -6,6 +6,15 @@ brief: 0023-the-slide-deck-as-html
 
 # 0023 — The slide deck, as a file you can present from
 
+## For you
+
+Added 2026-12-01 in the paperwork tidy, drawn only from this report's own text.
+
+- **What the brief was for:** Turn the slides into one HTML file, opened from disk, with arrow keys to advance.
+- **What was done:** slides.html opens from disk, fetches nothing, and prints one slide per page.
+- **The result:** Slide 7 does not fit. It is over by 52px at 1440×810. The other thirteen fit.
+- **What you must do:** Switch off the wifi and press Cmd+P on the machine before the day. The report says each is worth one minute.
+
 **One slide does not fit: slide 7.** It is over by 52px at 1440×810, and the
 type was not shrunk to hide it. Everything else in the brief is done.
 `slides.html` opens from disk, fetches nothing, and prints one slide per page.

@@ -6,6 +6,15 @@ brief: 0018-pdf-tabs-and-nice-to-have
 
 # 0018 — Tabs from PDFs, and headings without a colon
 
+## For you
+
+Added 2026-12-01 in the paperwork tidy, drawn only from this report's own text.
+
+- **What the brief was for:** Fix two bugs found with a real PDF: tabs in every quote, and a "Nice to Have" heading without a colon.
+- **What was done:** Both bugs were fixed mechanically, with no model. 172 tests pass, the gate is green, and the audit ran twice through Groq.
+- **The result:** The four nice-to-have number comes from a reconstruction, not the real post. If the post was pasted unwrapped, only the first would resolve.
+- **What you must do:** Paste the post once, so the number becomes a measurement.
+
 **Both bugs are fixed, both traps were checked rather than avoided, and both
 fixes are mechanical — no model goes near either one.** 172 tests pass, the
 gate is green, and the audit ran twice through Groq afterwards.

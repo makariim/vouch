@@ -6,6 +6,15 @@ date: 2026-09-16
 
 # 0015 — Backend: the last four gaps
 
+## For you
+
+Added 2026-12-01 in the paperwork tidy, drawn only from this report's own text.
+
+- **What the brief was for:** Close four small backend gaps found by wave 2.
+- **What was done:** All four gaps are closed, each with a test. A fifth fix was needed for a bug from brief 0012. 164 tests pass and the gate is green.
+- **The result:** It stays open because the real run through Groq did not happen. The run time and the real counts are NOT ESTABLISHED.
+- **What you must do:** Accept decision 0008, then do the real run. The report lists both as what is next.
+
 **All four gaps are closed, with a test each that was shown to fail when its
 change is taken away. 164 tests pass, `formwork check` is green.**
 

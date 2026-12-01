@@ -6,6 +6,15 @@ brief: 0020-read-the-pdf-in-reading-order
 
 # 0020 — Read the PDF in reading order
 
+## For you
+
+Added 2026-12-01 in the paperwork tidy, drawn only from this report's own text.
+
+- **What the brief was for:** Read the PDF resume in the order a person reads it, not the order the file was written.
+- **What was done:** The reader is now pdfplumber, which orders by where the characters sit. pypdf stays as a fallback.
+- **The result:** The author's name is now on line 1, and partly fell from 17 to 13 on the real DataRobot post. A true sidebar resume is NOT ESTABLISHED.
+- **What you must do:** Nothing stated in this report.
+
 **The author's name is now on line 1, and `partly` fell from 17 to 13 on the
 real DataRobot post.** The reader is `pdfplumber`, ordering by where the
 characters actually sit on the page. `repair.py` was not touched.

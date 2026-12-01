@@ -6,6 +6,15 @@ brief: 0008-browser-extension
 
 # 0008 — Browser extension
 
+## For you
+
+Added 2026-12-01 in the paperwork tidy, drawn only from this report's own text.
+
+- **What the brief was for:** A Chrome extension that notices a job post and gives a one-glance answer: apply or not, what would sink it, what to lead with.
+- **What was done:** The extension was written and the gate is green.
+- **The result:** It has never been loaded in a browser. The badge on a real LinkedIn post and a run against the real backend are both unmet.
+- **What you must do:** Read the section on what decision 0005 got wrong before the code notes. One finding means the panel's headline cannot be built as briefed.
+
 **The extension is written and the gate is green. It has never been loaded in a
 browser, and no browser was available in this session.**
 

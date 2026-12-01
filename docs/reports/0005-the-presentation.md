@@ -6,6 +6,15 @@ brief: 0005-the-presentation
 
 # 0005 — The presentation
 
+## For you
+
+Added 2026-12-01 in the paperwork tidy, drawn only from this report's own text.
+
+- **What the brief was for:** A fifteen minute talk with a live demo for the DataRobot Professional Services interview.
+- **What was done:** The slides (13 of them) and the demo script were written. Three things in the brief that no longer match the files were named.
+- **The result:** Neither has been rehearsed. All four done-when items are human acts, so the brief stays open.
+- **What you must do:** Rehearse against a clock, do two full demo runs, test the fallback, and do the two-metre test.
+
 **The slides and the demo script exist. Neither has been rehearsed, and no
 rehearsal is possible from here.**
 

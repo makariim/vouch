@@ -6,6 +6,15 @@ brief: 0004-bm25-retrieval
 
 # 0004 — BM25 retrieval
 
+## For you
+
+Added 2026-12-01 in the paperwork tidy, drawn only from this report's own text.
+
+- **What the brief was for:** Replace the word-count scoring in search with BM25, so requirement 12 finds FastAPI on line 77.
+- **What was done:** Search now uses BM25. The 38 tests pass and the gate is green.
+- **The result:** The test failed. Requirement 12 reached rank 7 and missed the cut by 0.19 points. The real audit was not re-run, as there was no Groq key.
+- **What you must do:** Decide whether to turn off length normalisation or widen the cut to 8. The report says the brief forbids the agent to decide.
+
 **BM25 is in. The falsifiable test failed.**
 
 Requirement 12 still does not retrieve line 77. It moved from unranked-past-6

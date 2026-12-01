@@ -6,6 +6,15 @@ brief: 0027-copy-the-enterprise-brain-design
 
 # 0027 — Copy the Enterprise Brain design
 
+## For you
+
+Added 2026-12-01 in the paperwork tidy, drawn only from this report's own text.
+
+- **What the brief was for:** Copy the visual system of the Enterprise Brain deck, with no word changed.
+- **What was done:** The deck wears the reference's system. Zero requests with networking dead. All 16 slides fit, and Cmd+P gives 16 pages.
+- **The result:** Gold and amber collide on slide 6. Body copy is about two-thirds the relative size of the old deck.
+- **What you must do:** Pick one of three fixes for slide 6. Also flip the brief's status to done yourself, or say the fence allows it.
+
 **The deck wears the reference's system. Zero requests with networking dead.
 All 16 slides fit. `Cmd+P` still gives 16 pages. No slide word changed.**
 

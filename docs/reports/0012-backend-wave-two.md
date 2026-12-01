@@ -6,6 +6,15 @@ brief: 0012-backend-wave-two
 
 # 0012 — Backend: the retry, and the contract's holes
 
+## For you
+
+Added 2026-12-01 in the paperwork tidy, drawn only from this report's own text.
+
+- **What the brief was for:** Make the retry fire, and close the holes in the contract.
+- **What was done:** The retry trigger changed. All seven contract gaps in decision 0006 are closed, and 40 new tests were added.
+- **The result:** The retry fired three times on the real post, on requirements 3, 20 and 22. A broken test led to a real defect in the scripted test double, which was fixed.
+- **What you must do:** Rule on whether the step set includes repair. The report says this needs a ruling.
+
 **The retry fired. Three times on the real post, without anybody pressing
 anything.** Requirements 3, 20 and 22. It is in the trace as a `retry` step
 with a sentence a person can read.

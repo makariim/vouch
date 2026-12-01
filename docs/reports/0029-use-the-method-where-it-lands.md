@@ -6,6 +6,15 @@ brief: 0029-use-the-method-where-it-lands
 
 # 0029 — Use the method where it lands
 
+## For you
+
+Added 2026-12-01 in the paperwork tidy, drawn only from this report's own text.
+
+- **What the brief was for:** Add the Professional Services argument: how the method changes what a customer is left holding.
+- **What was done:** Three edits, no new slide. A new row, "What the customer keeps", went on slide 16.
+- **The result:** Slide 16 grew from 539px to 625px and still has 107px of headroom. All 16 slides fit and the gate is green.
+- **What you must do:** Resolve commit 309d8d1, whose slides.html is one row behind its slides.md. The report says that is yours.
+
 **Three edits, no new slide. Slide 16 grew from 539px to 625px and still has
 107px of headroom. All 16 slides fit, nothing is fetched. Gate green.**
 

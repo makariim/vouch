@@ -30,7 +30,22 @@ date: 2026-09-13
 no report fails the gate**, because work that left nothing behind is work
 nobody can reconstruct later.
 
+**Optional, for a phase:** a `stream:` line names the run of briefs this one
+belongs to, and a `starts:` line says what must be true first (`now`, `after
+<stream>`, `decision NNNN`). The gate refuses an open brief whose `starts:` is
+not met. See Phases and gates in [`../loop.md`](../loop.md). A task needs
+neither.
+
+**A size, when it is not a task:** `size: checkpoint` (or round, phase,
+milestone). A brief with no `size:` line counts as a task. While it is open,
+`task-size` fails it once its body runs past 12 lines or its report names more
+than 5 files changed. Then say the size it has become, or cut it back to a
+task and brief the rest.
+
 Even a one line brief gets saved. One line plus those two is a complete file.
+
+**Done also needs the read-back**, two lines you write yourself in the report,
+described under Accepted in [`report.md`](report.md), or the gate is red.
 
 **A round takes a number too.** Its `docs/briefs/` file is short: this is a
 round, and the argument is in `docs/rounds/<name>/`. The full brief lives in
@@ -55,6 +70,13 @@ This is also the fence. What is listed is what may be touched.
 **Out of scope:** name the things that must not be touched, not only the things
 that may. "Everything else" is not an answer. Name the ones somebody might
 reasonably assume were included.
+
+**When more than one role works**, add a `## Team` table, the role's name first
+in each row. A relabel is the role's name then its title: `visual as art
+director`. A role with no file fails the gate (`roles-named`). A new role is
+drafted in this brief in the five section format of
+`formwork/roles/TEMPLATE.md` and accepted by the person before anybody writes
+it.
 
 ## 3. Must not happen
 

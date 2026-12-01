@@ -6,6 +6,15 @@ brief: 0026-the-deck-tells-a-story
 
 # 0026 — The deck tells a story
 
+## For you
+
+Added 2026-12-01 in the paperwork tidy, drawn only from this report's own text.
+
+- **What the brief was for:** Rewrite the deck's words so it tells a story, keeping every fact.
+- **What was done:** The order, the sentences and the slide shape changed. No number moved. Two rulings, for slides 8 and 2, are in.
+- **The result:** Sixteen slides. Every one has a headline and fits, nothing is fetched, and Cmd+P gives sixteen pages. The deck has never been spoken by a person.
+- **What you must do:** Nothing stated in this report.
+
 **Sixteen slides. Every one has a headline, every one fits, nothing is fetched,
 `Cmd+P` still gives sixteen pages.**
 

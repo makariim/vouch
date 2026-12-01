@@ -6,6 +6,15 @@ brief: 0030-the-readme-again
 
 # 0030 — The README again
 
+## For you
+
+Added 2026-12-01 in the paperwork tidy, drawn only from this report's own text.
+
+- **What the brief was for:** Rebuild the README in the shape of the author's formwork README.
+- **What was done:** The README now opens with three real verdicts and explains the name. Every command was run. The reference was not in the session, so FORMWORK.md was used.
+- **The result:** Four false things were false, and a fifth was too. A later correction added the content script disclosure.
+- **What you must do:** Nothing stated in this report.
+
 **The page now opens with three real verdicts, one of them empty, before it
 explains anything. The name is explained. Every command in it was run here
 today. Four false things were false; a fifth was too.**

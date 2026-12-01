@@ -6,6 +6,15 @@ brief: 0019-page-demo-safety
 
 # 0019 — Two things that would catch you out on stage
 
+## For you
+
+Added 2026-12-01 in the paperwork tidy, drawn only from this report's own text.
+
+- **What the brief was for:** Fix two things that could catch the author out on stage: a recording that looks real, and a reload that loses the resume.
+- **What was done:** A recording now says so at the top of the page and on the answer. A reload no longer loses the resume.
+- **The result:** The reload was confirmed against a running backend. The gate is green, 12 checks.
+- **What you must do:** Nothing stated in this report.
+
 **A recording now says so across the top of the page and again on the answer
 itself, and a reload no longer loses the resume.** Nothing outside `web/` was
 touched and no backend change was needed.

@@ -6,6 +6,15 @@ brief: 0016-detection-on-real-pages
 
 # 0016 — Find the job post on any page
 
+## For you
+
+Added 2026-12-01 in the paperwork tidy, drawn only from this report's own text.
+
+- **What the brief was for:** Make the extension find the job post on any page, without a list of sites.
+- **What was done:** The detection mechanism was replaced with a scorer. It was measured on rebuilt copies of real pages, with the site list switched off.
+- **The result:** Counts fell to 27 on all three reconstructions, from 45, 40 and 57. It has not run on a real LinkedIn page, so that is NOT ESTABLISHED.
+- **What you must do:** Measure it on real pages by hand in a browser. The report says this takes twenty minutes.
+
 **The mechanism is replaced and it works. It has not been run on a real
 LinkedIn page, because no session can reach one.**
 

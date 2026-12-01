@@ -6,6 +6,15 @@ brief: 0002-audit-frontend
 
 # 0002 — Audit frontend
 
+## For you
+
+Added 2026-12-01 in the paperwork tidy, drawn only from this report's own text.
+
+- **What the brief was for:** One page to paste a job post and a resume, press a button, and watch the audit happen live. This page is the demo.
+- **What was done:** The page was built in three files plus a hand-written fixture. It runs the whole fixture end to end, and it ran against a stand-in backend.
+- **The result:** It has not run against the real backend, which did not exist yet. The two-metre test has not been run by a human.
+- **What you must do:** Do the two-metre test yourself. The report says it takes one minute.
+
 The page is built and runs the whole fixture end to end. It has also been run
 against a **stand-in** backend over real server-sent events, not against the
 real one, which does not exist yet.

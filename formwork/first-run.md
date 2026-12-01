@@ -10,8 +10,10 @@ about a second. Your share is step 4, which is real work on your own project,
 and nobody can time that for you.
 
 > [!TIP]
-> **`command not found: formwork`?** Every command here has a second form that
-> needs nothing installed. [`troubleshooting.md`](troubleshooting.md) has both.
+> **`command not found: formwork`?** It installed fine, and pip put it
+> somewhere your shell does not search. Put `python3 -m formwork_cli` in front
+> of every command here and they all work.
+> [`troubleshooting.md`](troubleshooting.md) has the other two ways.
 
 ---
 
@@ -144,6 +146,17 @@ Nothing unasked, nothing skipped, brief was accurate.
 Four lines, answering the three questions that matter: what was done beyond the
 request, what was skipped, and whether the brief was right.
 
+Then add two lines of your own, once you have read it:
+
+```
+accepted: 2026-10-13
+in my words: foo is bar now, and I kept the old name out.
+```
+
+**These are yours, not the agent's.** If you cannot write the second line, you
+have not read the report yet. A brief saved as a file cannot be marked done
+without them.
+
 > [!IMPORTANT]
 > **Then it stops.** It does not start the next thing. That is the loop, and
 > `STOP` is the part worth keeping if you keep nothing else.
@@ -181,7 +194,7 @@ arrives:
 
 ## What you have not been told
 
-Forty-seven rules exist, in [`rules/`](rules/). Thirteen you meet daily,
+Forty-eight rules exist, in [`rules/`](rules/). Fourteen you meet daily,
 thirty-four for particular situations. You have seen three of them, by
 watching them catch something.
 

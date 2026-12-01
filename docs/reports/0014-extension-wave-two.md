@@ -6,6 +6,15 @@ date: 2026-09-15
 
 # 0014 — The extension: apply the design, get its answer back
 
+## For you
+
+Added 2026-12-01 in the paperwork tidy, drawn only from this report's own text.
+
+- **What the brief was for:** Apply the design to the extension, and fix what stopped the panel working in live mode.
+- **What was done:** The design is applied, the live answer works against the real backend, and icons exist. It was loaded in a browser for the first time.
+- **The result:** It has not been walked across five real job posts, so it stays open. The panel cannot draw two parts of the artboard.
+- **What you must do:** Walk five real job posts, LinkedIn first, with the extension loaded by hand. The report says it is twenty minutes.
+
 **The design is applied, the live answer works end to end against the real
 backend, and the icons exist. The extension has now been loaded in a browser,
 which had never been done.**

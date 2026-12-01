@@ -5,6 +5,15 @@ date: 2026-09-15
 
 # 0006 — Design and brand
 
+## For you
+
+Added 2026-12-01 in the paperwork tidy, drawn only from this report's own text.
+
+- **What the brief was for:** Make a name, a mark and a visual system, with assets two other sessions can drop in.
+- **What was done:** The name is Attest. Tokens, a mark, a favicon and six artboards were made. The old palette failed the greyscale test, so four hex values moved.
+- **The result:** Both named checks passed: greyscale, after the palette change, and the mark at 16px. Dark mode was not done.
+- **What you must do:** Nothing stated in this report. The steps it lists are for the other two sessions.
+
 The name is **Attest**. The tokens are in `design/tokens.css`. The canvas is at
 https://claude.ai/artifact/JqaTgAP4sMMwUrNnwu25Pf
 

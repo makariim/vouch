@@ -6,6 +6,15 @@ brief: 0024-the-vision-and-the-tools
 
 # 0024 — What the presentation does not say
 
+## For you
+
+Added 2026-12-01 in the paperwork tidy, drawn only from this report's own text.
+
+- **What the brief was for:** Add six things the deck did not say that the assignment email names or scores.
+- **What was done:** All six gaps are in. The deck is seventeen slides, up from fourteen, and all seventeen fit.
+- **The result:** The clock closes at fourteen and a half minutes, with questions after the fifteen. A gate claim in the brief could not be evidenced, so it is not on a slide.
+- **What you must do:** Prepare for a question on a DataRobot product or customer. The report suggests ten minutes on their product pages.
+
 **All six gaps are in the deck. The clock closes at fourteen and a half
 minutes, and it closes by declaring that questions are after the fifteen, not
 inside it.** Under the other reading there is half a minute for questions, which

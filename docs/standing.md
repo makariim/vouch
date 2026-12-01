@@ -1,6 +1,6 @@
 ---
-updated: 2026-09-16
-by: report 0005
+updated: 2026-12-01
+by: paperwork tidy, Director order 0616
 ---
 
 # Standing brief
@@ -121,29 +121,37 @@ All four accepted 2026-09-15. The records hold the reasoning.
 
 ## What is next
 
-**Nothing is left to build. Three things remain and all three are the human's.**
+Updated 2026-12-01 from the briefs and reports on disk. Nothing below is marked
+done unless a file shows it done.
 
-**1. The repo page.** Add the description and topics beside *About*. Thirty
-seconds. Suggested text is in the session transcript; any honest one-liner does.
+**Since the last update, nine more pieces of work are done (0022 to 0030, all
+2026-09-17).** The deck was revised and is now `docs/presentation/slides.html`:
+16 slides that fit and fetch nothing. The key is read from `.env` (181 tests
+per report 0028). The README was rewritten. Their reports carry no read-back
+from you yet.
 
-**2. The handover session, brief `0010`. Paused at step 8 of 17.**
+**Two briefs are still open, and the gate allows only one.** You choose which
+to finish or drop.
 
-Say `next` in a fresh session running that brief and it resumes at **step 9,
-`extract`**. Steps 1–8 are done: the problem, what Vouch does, why one big model
-call fails, the two ways in, why the extension is not a scraper, what is on
-screen, the two speeds, and the shape of the graph.
+**1. Rehearse the presentation twice, against a clock.** No file shows this
+done. Reports 0022 and 0024 both say the deck was never spoken against a clock.
 
-The running example throughout is **requirement 13, "Proficiency with
-containerization using Docker"**. It never switches.
+**2. The handover session, brief `0010`.** No file shows progress past step 8
+of 17. Say `next` in a fresh session running that brief and it resumes at
+**step 9, `extract`**. Steps 12 and 14 (`verify`, and where the agent decides
+for itself) are still ahead.
 
-**Steps 12 and 14 are the two that matter most and are still ahead** — `verify`
-(why a fabricated quote is impossible) and where the agent decides for itself.
+**3. Brief `0011`, design take two.** Open since 2026-09-15. No report exists
+for it.
 
-**3. Rehearse the presentation twice, against a clock.** Never done. The only
-untested part of the deliverable, and it carries four of the five scoring
-criteria.
+**4. The repo page.** Add the description and topics beside *About*. No file
+shows this done.
 
-**Do 3 before 2 if there is only time for one.**
+**5. Rule on gold and amber on slide 6**, raised in report 0027. Whether it was
+ruled since is not stated in the files.
+
+Whether the interview and its presentation have already happened is NOT
+ESTABLISHED from the files.
 
 ## What we tried and stopped
 

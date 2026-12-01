@@ -6,6 +6,15 @@ brief: 0003-groq-and-the-first-real-run
 
 # 0003 — Groq, and the first real run
 
+## For you
+
+Added 2026-12-01 in the paperwork tidy, drawn only from this report's own text.
+
+- **What the brief was for:** Add a Groq model beside the Anthropic one, then run the real audit for the first time on the DataRobot post and the real resume.
+- **What was done:** Groq was added as the default. The real audit ran: 21 requirements, 58 seconds, clean exit.
+- **The result:** The verdicts are mostly defensible. But the retry loop never fired, and at least one verdict is wrong because retrieval missed the evidence.
+- **What you must do:** Read the output and decide if it is showable. The report says that call is not the agent's.
+
 **It ran.** 21 requirements, 58 seconds, clean exit, on the real DataRobot post
 and the real resume.
 

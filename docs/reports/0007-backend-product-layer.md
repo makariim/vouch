@@ -6,6 +6,15 @@ brief: 0007-backend-product-layer
 
 # 0007 — Backend: ingestion and the product layer
 
+## For you
+
+Added 2026-12-01 in the paperwork tidy, drawn only from this report's own text.
+
+- **What the brief was for:** Fix the damaged resume text from the PDF, then turn the report into an answer.
+- **What was done:** Line repair and the product layer were built. 114 tests pass, up from 38, and the gate is green.
+- **The result:** The real run did not happen, because reading the key in `.env` was blocked. An offline replay showed undersells returned 8 items, 6 of them on the two flattened skills rows.
+- **What you must do:** Nothing stated in this report. The real run is the one open item.
+
 **Everything in the brief is built and the gate is green. 114 tests, up from
 38. The real run did not happen: the Groq key lives in `.env` and reading it is
 blocked by a deny rule on this machine.**

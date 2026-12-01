@@ -6,6 +6,15 @@ by: working session
 
 # 0001 — Evidence audit core
 
+## For you
+
+Added 2026-12-01 in the paperwork tidy, drawn only from this report's own text.
+
+- **What the brief was for:** Build the core audit: pull the requirements from a job post and quote the resume line that evidences each.
+- **What was done:** The graph, the endpoint and the checks were built and are green. Four mismatches with the brief were flagged.
+- **The result:** The real run was blocked here, with no model credentials and no post or resume. A later note says it was done under brief 0003, and nothing else was left open.
+- **What you must do:** Decide where the real run lands. The report says the owner can decide.
+
 **The brief is not done. Status stays `open`.** The graph, the endpoint and the
 checks are built and green. The one thing section 4 asks for that cannot be
 produced here is the real run: there are no model credentials on this machine

@@ -6,6 +6,15 @@ brief: 0013-page-wave-two
 
 # 0013 — The page: apply the design, close the gaps
 
+## For you
+
+Added 2026-12-01 in the paperwork tidy, drawn only from this report's own text.
+
+- **What the brief was for:** Apply the new design to the page, and close the two gaps brief 0009 left.
+- **What was done:** The design is applied and both gaps are closed. Both ran against the real backend.
+- **The result:** The two-metre test was not done; it was checked in greyscale only. Three things on the board were not built, because no data backs them.
+- **What you must do:** Nothing stated in this report.
+
 **The design is applied, both gaps are closed, and both of them have been run
 against the real backend.**
 

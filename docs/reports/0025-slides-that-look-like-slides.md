@@ -6,6 +6,15 @@ brief: 0025-slides-that-look-like-slides
 
 # 0025 — Slides that look like slides
 
+## For you
+
+Added 2026-12-01 in the paperwork tidy, drawn only from this report's own text.
+
+- **What the brief was for:** Make the slides look like slides, with a large headline, without changing a word of an argument.
+- **What was done:** All 17 slides have a headline. All 17 fit, nothing is fetched, and Cmd+P gives 17 pages. Your three rulings are in.
+- **The result:** A first pass wrongly reported sixteen headlines, due to a bug on slide 17. It was fixed. Nothing is outstanding.
+- **What you must do:** Nothing stated in this report.
+
 **All 17 slides have a headline. All 17 fit. Nothing is fetched, and `Cmd+P`
 still gives 17 pages.** No argument lost a word.
 

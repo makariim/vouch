@@ -6,6 +6,15 @@ brief: 0017-upload-a-pdf-resume
 
 # 0017 — Upload a PDF resume
 
+## For you
+
+Added 2026-12-01 in the paperwork tidy, drawn only from this report's own text.
+
+- **What the brief was for:** Let a person upload a PDF resume from the page, since nobody has a .txt resume.
+- **What was done:** Upload, the line and repair counts, audit by resume id, and "see how we read it" all shipped. No backend change.
+- **The result:** 56 lines and 23 repairs. 14 verdicts, 14 line numbers, 14 identical lines. The page does not pick up a stored resume on reload.
+- **What you must do:** Say if the page should load a stored resume on reload. The report says it is small.
+
 **A real PDF uploads from the page, the line count and the repair count both
 appear, an audit runs against it by `resume_id`, and "see how we read it"
 shipped.** All four error paths show a calm sentence. Pasting still works and

@@ -7,15 +7,16 @@ Two of the three numbers below are measured. The most important one is not.
 ## The gate. Measured
 
 ```
-$ time formwork check
-real 3.77
-real 3.81
-real 3.92
+$ /usr/bin/time -p formwork/fw check
+real 17.57
+real 7.08
+real 13.62
 ```
 
-About four seconds on this repository, over three runs. That is one
-run of all twelve checks over 201 files, including the fixtures each check is tried
-against. It runs at the end of
+Between seven and eighteen seconds on this repository, over three runs on
+2026-11-15, on a machine doing other work. The spread is the machine, not the
+gate. That is one run of all seventeen checks over 409 files, including the
+fixtures each check is tried against. It runs at the end of
 every turn in which something changed.
 
 **What would make that wrong:** it scales with how many files you have, and with
@@ -25,11 +26,11 @@ this line.
 ## What the kit adds to your repository. Measured
 
 ```
-$ find formwork -type f | wc -l
-201
+$ find formwork -type f -not -path '*/__pycache__/*' | wc -l
+454
 ```
 
-201 files. Plain text and a few small programs. Python 3, standard library only,
+454 files, counted with the `task-size` check and its fixtures in place. Plain text and a few small programs. Python 3, standard library only,
 no dependencies of any kind. It costs nothing to carry and nothing to install.
 
 ---

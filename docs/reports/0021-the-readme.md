@@ -6,6 +6,15 @@ brief: 0021-the-readme
 
 # 0021 — The README
 
+## For you
+
+Added 2026-12-01 in the paperwork tidy, drawn only from this report's own text.
+
+- **What the brief was for:** A one-page README that answers four questions for a DataRobot interviewer.
+- **What was done:** README.md was written, 137 lines. Every command in it was run here as written. The gate is green, 12 checks.
+- **The result:** `uv run pytest` fails in the working copy, because the old scripts point at the old job-hunter path. The test count is 173, not 172.
+- **What you must do:** Decide whether to rebuild the virtual environment. The report says that is the human's call.
+
 **`README.md` exists, answers the four questions, and every command in it was
 run here as written.** One file changed. No code, no tests, no other document.
 

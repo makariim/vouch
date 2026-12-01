@@ -6,6 +6,15 @@ brief: 0022-revise-the-presentation
 
 # 0022 — Revise the presentation
 
+## For you
+
+Added 2026-12-01 in the paperwork tidy, drawn only from this report's own text.
+
+- **What the brief was for:** Revise the deck for three things that happened after it was written. Keep the voice, the shape and the clock.
+- **What was done:** Everything in the brief was done except the timing. A new slide 7 holds the reading-order result.
+- **The result:** The deck was never read aloud, so it has no timing. On paper both demo parts fit: 40s against 45s, and 114s against 255s.
+- **What you must do:** Rehearse. The report says it is the only thing that can settle the fifteen minutes.
+
 **The deck was not read aloud against a clock, so it has no timing.** That is
 the one thing in section 5 this session could not do, and the rest of the report
 is worth less because of it. Everything else in the brief is done.
